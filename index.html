@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aman Digital Studio | Website Design Kashipur</title>
+<meta name="claude:search" content="Landing page of Aman Digital Studio, a small digital studio in Kashipur, Uttarakhand, offering website creation, Excel and Power BI dashboards and Instagram page handling. Opens with an animated logo intro, then a colourful violet pink and amber look with moving aurora background, glass cards, scrolling ticker and a contact form that opens WhatsApp. Like a link in bio page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Anton&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf7ff;--bg2:#f0e8ff;--text:#1a1033;--muted:#5d5478;--card:rgba(255,255,255,.72);--line:rgba(108,59,255,.2);--a1:#6c3bff;--a2:#ff3d81;--a3:#ffb800;--a4:#00c9a7;--wa:#1faa59;--sh:0 12px 34px rgba(108,59,255,.16);color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0820;--bg2:#130e33;--text:#f5f2ff;--muted:#b4acd6;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.14);--a1:#8a63ff;--a2:#ff5c9a;--a3:#ffc83d;--a4:#2de2c2;--sh:0 12px 34px rgba(0,0,0,.45);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0820;--bg2:#130e33;--text:#f5f2ff;--muted:#b4acd6;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.14);--a1:#8a63ff;--a2:#ff5c9a;--a3:#ffc83d;--a4:#2de2c2;--sh:0 12px 34px rgba(0,0,0,.45);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.6;overflow-x:hidden}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px;position:relative}
+.grad{background:linear-gradient(110deg,var(--a1),var(--a2) 50%,var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
+#intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;text-align:center;background:linear-gradient(135deg,#1b0b5c,#6c1fd1 45%,#ff3d81);color:#fff;animation:lift .9s cubic-bezier(.8,0,.2,1) 2.5s forwards}
+#intro .lg{width:92px;height:92px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font:700 34px 'Poppins',sans-serif;background:rgba(255,255,255,.15);border:2px solid rgba(255,255,255,.7);animation:pop .8s cubic-bezier(.2,1.4,.4,1) both}
+#intro h2{font:400 clamp(26px,7vw,44px) 'Anton',sans-serif;letter-spacing:6px;margin:0;animation:track 1.6s ease-out both}
+#intro p{margin:6px 0 20px;opacity:.85;font-size:14px;letter-spacing:2px}
+#intro .bar{width:190px;height:4px;margin:0 auto;background:rgba(255,255,255,.25);border-radius:4px;overflow:hidden}
+#intro .bar i{display:block;height:100%;background:#ffb800;animation:fill 2.2s ease-in-out both}
+@keyframes pop{from{transform:scale(.2) rotate(-90deg);opacity:0}}
+@keyframes track{from{letter-spacing:30px;opacity:0}}
+@keyframes fill{from{width:0}to{width:100%}}
+@keyframes lift{to{transform:translateY(-100%);visibility:hidden}}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.aurora i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.45;animation:drift 14s ease-in-out infinite}
+.aurora i:nth-child(1){width:420px;height:420px;background:var(--a1);top:-120px;left:-100px}
+.aurora i:nth-child(2){width:360px;height:360px;background:var(--a2);top:30%;right:-120px;animation-delay:-5s}
+.aurora i:nth-child(3){width:340px;height:340px;background:var(--a3);bottom:-120px;left:25%;opacity:.3;animation-delay:-9s}
+@keyframes drift{50%{transform:translate(50px,-40px) scale(1.15)}}
+#pg{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));z-index:60}
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:62px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--a1),var(--a2));display:grid;place-items:center;color:#fff;font-size:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:600 15px 'Poppins',sans-serif;padding:13px 22px;border-radius:999px;text-decoration:none;transition:transform .2s,box-shadow .2s;position:relative;overflow:hidden}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.btn-wa{background:linear-gradient(120deg,#1faa59,#12c46b);color:#fff;box-shadow:0 10px 26px rgba(31,170,89,.4)}
+.btn-wa:after{content:"";position:absolute;top:0;left:-70%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:shine 3.2s infinite}
+@keyframes shine{to{left:140%}}
+.btn-ig{background:linear-gradient(120deg,var(--a1),var(--a2));color:#fff;box-shadow:0 10px 26px rgba(255,61,129,.35)}
+.btn-line{background:var(--card);color:var(--text);border:1.5px solid var(--line)}
+.sm{padding:9px 16px;font-size:14px}
+.hero{padding:70px 0 40px}
+.eyebrow{display:inline-block;background:var(--card);border:1px solid var(--line);padding:6px 14px;border-radius:999px;font-size:13px;color:var(--muted);backdrop-filter:blur(8px)}
+h1{font:400 clamp(40px,10vw,76px)/1.05 'Anton','Poppins',sans-serif;margin:18px 0 14px;letter-spacing:.5px}
+.rot{display:inline-block;min-width:2ch;border-right:4px solid var(--a3);animation:caret .8s steps(1) infinite}
+@keyframes caret{50%{border-color:transparent}}
+.sub{font-size:17px;color:var(--muted);max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+.bento{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));margin-top:8px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;backdrop-filter:blur(10px);box-shadow:var(--sh)}
+.tile b{display:block;font:400 34px 'Anton',sans-serif;letter-spacing:.5px}
+.tile span{font-size:13px;color:var(--muted)}
+.ticker{overflow:hidden;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));color:#fff;padding:12px 0;margin:30px 0 0;transform:rotate(-1.2deg)}
+.ticker div{display:flex;gap:40px;white-space:nowrap;width:max-content;animation:run 22s linear infinite;font:400 20px 'Anton',sans-serif;letter-spacing:2px}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding:56px 0}
+h2.t{font:400 clamp(30px,7vw,46px) 'Anton',sans-serif;margin:0 0 8px;letter-spacing:.5px}
+.lead{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--sh);backdrop-filter:blur(10px);transition:transform .2s;transform-style:preserve-3d}
+.ico{font-size:38px;display:inline-block;animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px) rotate(4deg)}}
+.card h3{margin:10px 0 6px;font-size:20px}
+.card p{margin:0 0 16px;color:var(--muted);font-size:15px}
+.price{display:inline-block;background:linear-gradient(120deg,var(--a3),var(--a2));color:#1a1033;font-weight:700;font-size:13px;border-radius:999px;padding:4px 14px;margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-weight:600;font-size:14px;transition:transform .2s,background .2s}
+.tag:hover{transform:translateY(-4px) rotate(-2deg);background:linear-gradient(120deg,var(--a1),var(--a2));color:#fff}
+.demo{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:center}
+.mock{background:linear-gradient(145deg,#0b1328,#2a1070);border-radius:22px;padding:22px;color:#fff;box-shadow:var(--sh)}
+.seats{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:14px}
+.seat{aspect-ratio:1;border-radius:7px;background:#3b4468}
+.seat.free{background:#b6f23a;animation:blink 2.4s infinite}
+@keyframes blink{50%{opacity:.3}}
+.steps{counter-reset:s;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.step{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 20px 20px;position:relative;backdrop-filter:blur(10px)}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-15px;left:18px;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--a3),var(--a2));color:#1a1033;font-weight:700;display:grid;place-items:center}
+.step b{display:block;margin-top:4px}
+form{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--sh);display:grid;gap:14px;max-width:640px;backdrop-filter:blur(12px)}
+label{font-weight:600;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:400 15px 'Poppins',sans-serif;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);background:color-mix(in srgb,var(--bg) 70%,transparent);color:var(--text);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--a2);border-color:transparent}
+.note{font-size:13px;color:var(--muted);margin:0}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:30px 0 96px;text-align:center;color:var(--muted);font-size:14px}
+footer a{color:var(--a2);text-decoration:none;font-weight:600}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;font-size:28px;text-decoration:none;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,170,89,.6)}70%{box-shadow:0 0 0 22px rgba(31,170,89,0)}100%{box-shadow:0 0 0 0 rgba(31,170,89,0)}}
+#glow{position:fixed;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;background:radial-gradient(circle,rgba(255,61,129,.22),transparent 65%);pointer-events:none;z-index:-1;display:none}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media (hover:hover) and (pointer:fine){#glow{display:block}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}#intro{display:none}}
+</style>
+</head>
+<body>
+<div id="intro"><div><div class="lg">AD</div><h2>AMAN DIGITAL STUDIO</h2><p>WEB · DIGITAL · DATA</p><div class="bar"><i></i></div></div></div>
+<div class="aurora"><i></i><i></i><i></i></div><div id="glow"></div><div id="pg"></div>
+
+<header><div class="wrap nav">
+  <div class="brand"><span class="logo">AD</span><span>Aman Digital Studio</span></div>
+  <a class="btn btn-wa sm" data-wa="Namaste! Mujhe aapki service ke baare mein jaanna hai.">💬 WhatsApp</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <span class="eyebrow">📍 Kashipur, Uttarakhand</span>
+  <h1>Aapke <span class="rot grad" id="rot">Cafe</span><br>ki website, <span class="grad">bilkul zabardast</span></h1>
+  <p class="sub">Websites, Excel aur Power BI dashboards, aur Instagram page handling. Pehle FREE demo dekho, pasand aaye tabhi aage baat.</p>
+  <div class="cta">
+    <a class="btn btn-wa" data-wa="Namaste! Mujhe apne business ke liye FREE demo chahiye.">🎁 WhatsApp pe FREE demo maango</a>
+    <a class="btn btn-ig" href="https://ig.me/m/aman.digital_studio" target="_blank" rel="noopener">📸 Instagram DM</a>
+    <a class="btn btn-line" href="#services">Services dekho ↓</a>
+  </div>
+  <div class="bento">
+    <div class="tile rv"><b class="grad" data-count="0" data-pre="₹">₹0</b><span>Demo pehle, bilkul free</span></div>
+    <div class="tile rv"><b class="grad" data-count="2000" data-pre="₹" data-suf="+">₹0</b><span>Website se shuru</span></div>
+    <div class="tile rv"><b class="grad">24x7</b><span>Aapka business online</span></div>
+  </div>
+</div>
+<div class="ticker"><div><span>WEBSITES ✦ DASHBOARDS ✦ REELS ✦ BRANDING ✦ KASHIPUR ✦</span><span>WEBSITES ✦ DASHBOARDS ✦ REELS ✦ BRANDING ✦ KASHIPUR ✦</span><span>WEBSITES ✦ DASHBOARDS ✦ REELS ✦ BRANDING ✦ KASHIPUR ✦</span><span>WEBSITES ✦ DASHBOARDS ✦ REELS ✦ BRANDING ✦ KASHIPUR ✦</span></div></div>
+</section>
+
+<section id="services"><div class="wrap">
+  <h2 class="t rv">Hum kya karte hain</h2>
+  <p class="lead rv">Apni zaroorat chuno, seedha WhatsApp par message bhejo.</p>
+  <div class="grid">
+    <div class="card rv"><span class="ico">🌐</span><h3>Website Creation</h3><span class="price">₹2,000 se shuru</span><p>Cafe, gym, coaching, shop, library ya startup ke liye sundar, mobile friendly website, jisme WhatsApp button aur address ek jagah ho.</p><a class="btn btn-wa sm" data-wa="Namaste! Mujhe apne business ki website banwani hai.">Website banwani hai</a></div>
+    <div class="card rv"><span class="ico">📊</span><h3>Data Reports &amp; Dashboards</h3><span class="price">Zaroorat ke hisaab se</span><p>Excel reports, Power BI aur Tableau dashboards, data cleaning aur analysis. Dukaan ka hisaab ab ek screen par.</p><a class="btn btn-wa sm" data-wa="Namaste! Mujhe data report ya dashboard banwana hai.">Dashboard chahiye</a></div>
+    <div class="card rv"><span class="ico">📱</span><h3>Digital Marketing &amp; Page Handling</h3><span class="price">Zaroorat ke hisaab se</span><p>Instagram page handling, reels aur post editing, branding aur daily content, taaki aapke page par zyada log aayein.</p><a class="btn btn-wa sm" data-wa="Namaste! Mujhe apne page ki handling aur marketing ke baare mein baat karni hai.">Page handling chahiye</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="t rv">Hamare <span class="grad">Skills</span></h2>
+  <p class="lead rv">Jin tools se kaam hota hai.</p>
+  <div class="tags rv"><span class="tag">🌐 Website Design</span><span class="tag">📗 Advanced Excel</span><span class="tag">📊 Power BI</span><span class="tag">📈 Tableau</span><span class="tag">🗄️ SQL</span><span class="tag">🧹 Data Cleaning</span><span class="tag">🎬 Reels Editing</span><span class="tag">🎨 Branding</span></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="t rv">Demo Project</h2>
+  <p class="lead rv">Ek demo website, jo hamne Kashipur Library ke liye banayi: seat chuno aur WhatsApp par book karo.</p>
+  <div class="demo rv">
+    <div class="mock"><b>Kashipur Library</b><div style="opacity:.75;font-size:13px">Demo website</div><div class="seats" id="seats"></div></div>
+    <div><p>Is demo mein visitor seat map dekhta hai, apni seat chunta hai aur ek tap mein WhatsApp par booking message bhejta hai.</p>
+    <a class="btn btn-wa" data-wa="Namaste! Maine Kashipur Library ka demo dekha. Mujhe apne business ke liye aisi website chahiye.">Aisi website mujhe bhi chahiye</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="t rv">Kaise kaam hota hai</h2>
+  <p class="lead rv">4 simple steps.</p>
+  <div class="steps">
+    <div class="step rv"><b>Message karo</b>WhatsApp par apna business batao.</div>
+    <div class="step rv"><b>Free demo</b>Hum aapke liye demo bana ke dikhate hain.</div>
+    <div class="step rv"><b>Pasand aaye</b>Tabhi aage baat, koi dabav nahi.</div>
+    <div class="step rv"><b>Website live</b>Aapka business online ho jata hai.</div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2 class="t rv">Seedha <span class="grad">message</span> bhejo</h2>
+  <p class="lead rv">Form bharo, WhatsApp khulega aur aapka message seedha hamare paas aayega.</p>
+  <form id="f" class="rv">
+    <label>Aapka naam<input id="n" required placeholder="Jaise: Rahul"></label>
+    <label>Aapko kya chahiye?<select id="s"><option>Website banwani hai</option><option>Data report / Dashboard</option><option>Digital marketing / Page handling</option><option>Kuch aur</option></select></label>
+    <label>Aapka business aur message<textarea id="m" rows="3" placeholder="Jaise: Meri Kashipur mein cafe hai, website chahiye"></textarea></label>
+    <div class="row"><button class="btn btn-wa" type="submit">💬 WhatsApp pe bhejo</button><a class="btn btn-ig" href="https://ig.me/m/aman.digital_studio" target="_blank" rel="noopener">📸 Instagram pe DM</a></div>
+    <p class="note">Send dabane par WhatsApp khulega. Wahan ek baar Send dabana hoga.</p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© Aman Digital Studio · Kashipur, Uttarakhand<br><a href="https://www.instagram.com/aman.digital_studio/" target="_blank" rel="noopener">📸 @aman.digital_studio</a></div></footer>
+<a class="fab" data-wa="Namaste! Mujhe aapki service ke baare mein jaanna hai." aria-label="WhatsApp">💬</a>
+
+<script>
+// WhatsApp number with country code, digits only. Example: 919876543210
+var WA_NUMBER="919012747086";
+function wa(t){return "https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(t)}
+document.querySelectorAll("[data-wa]").forEach(function(a){a.href=wa(a.getAttribute("data-wa"));a.target="_blank";a.rel="noopener"});
+document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();
+ var t="Namaste! Mera naam "+document.getElementById("n").value+" hai.\nMujhe chahiye: "+document.getElementById("s").value+"\n"+document.getElementById("m").value;
+ window.open(wa(t),"_blank")});
+var words=["Cafe","Gym","Coaching","Shop","Library","Salon"],wi=0,ci=0,del=false,el=document.getElementById("rot");
+(function type(){var w=words[wi];el.textContent=w.slice(0,ci);
+ if(!del&&ci<w.length){ci++;setTimeout(type,110)}else if(!del){del=true;setTimeout(type,1300)}
+ else if(ci>0){ci--;setTimeout(type,60)}else{del=false;wi=(wi+1)%words.length;setTimeout(type,200)}})();
+var s=document.getElementById("seats"),free=[3,9,12,18,22,27,31,38];
+for(var i=0;i<40;i++){var d=document.createElement("div");d.className="seat"+(free.indexOf(i)>-1?" free":"");d.style.animationDelay=(i%5)*0.3+"s";s.appendChild(d)}
+function count(e){var n=+e.getAttribute("data-count");if(!n)return;var st=null;(function f(t){if(!st)st=t;var p=Math.min(1,(t-st)/1400);e.textContent=(e.getAttribute("data-pre")||"")+Math.round(n*p).toLocaleString("en-IN")+(p===1?(e.getAttribute("data-suf")||""):"");if(p<1)requestAnimationFrame(f)})(performance.now())}
+var rvs=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add("in");x.target.querySelectorAll("[data-count]").forEach(count);io.unobserve(x.target)}})},{threshold:.12});rvs.forEach(function(x){io.observe(x)})}
+else{rvs.forEach(function(x){x.classList.add("in");x.querySelectorAll("[data-count]").forEach(count)})}
+var pg=document.getElementById("pg"),gl=document.getElementById("glow");
+window.addEventListener("scroll",function(){var h=document.documentElement;pg.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+"%"},{passive:true});
+window.addEventListener("pointermove",function(e){gl.style.left=e.clientX+"px";gl.style.top=e.clientY+"px"},{passive:true});
+document.querySelectorAll(".card").forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform="perspective(700px) rotateX("+(-y*7)+"deg) rotateY("+(x*7)+"deg) translateY(-4px)"});c.addEventListener("pointerleave",function(){c.style.transform=""})});
+</script>
+</body>
+</html>
